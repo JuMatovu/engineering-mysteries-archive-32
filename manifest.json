@@ -1,0 +1,291 @@
+{
+  "volume": {
+    "number": 32,
+    "repo": "engineering-mysteries-archive-32",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-32.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-32/releases/download/archive-v1/Engineering-Mysteries-Archive-32.zip",
+    "zip_sha256": "5a0e1cd30ebc6c45c6c7b6ef7d830a2727ab2a263c0040f6e6467daeb2592311",
+    "zip_bytes": 74410154,
+    "source_bytes": 74391422,
+    "release_bytes": 147377050,
+    "files": 21,
+    "episodes": [
+      289,
+      290,
+      291,
+      292
+    ]
+  },
+  "episodes": [
+    {
+      "number": 289,
+      "title": "Why Does a Rearview Mirror Darken by Itself?",
+      "description": "Actual automatic-dimming mirror photos, an authentic electrochromic aircraft window comparison and labeled optical diagrams explain reversible electrochromic dimming. General driving footage does not show verified dimming.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 28162564,
+      "archive": "engineering-mysteries-archive-32",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-289-Captions.srt",
+          "role": "captions",
+          "size": 2793,
+          "sha256": "672c93ff5ac7b7d7a11c237fb2736f1d9ccaf09596f6bb4e7bdfe551ed81aa19",
+          "episode": 289,
+          "zip_path": "289/Engineering-Mysteries-289-Captions.srt",
+          "url": "media/289/Engineering-Mysteries-289-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-289-Credits.txt",
+          "role": "credits",
+          "size": 1807,
+          "sha256": "e3430b6676babf495f1654ab4987b8f28b43cf53f70ba658d6e828bc034e449c",
+          "episode": 289,
+          "zip_path": "289/Engineering-Mysteries-289-Credits.txt",
+          "url": "media/289/Engineering-Mysteries-289-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-289-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 411292,
+          "sha256": "7b13291d06a2dfe9eaadf848b062560d43215252f36386bc75610b3b99f13018",
+          "episode": 289,
+          "zip_path": "289/Engineering-Mysteries-289-Thumbnail.jpg",
+          "url": "media/289/Engineering-Mysteries-289-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-289-Why-Rearview-Mirrors-Darken-Themselves.mp4",
+          "role": "video",
+          "size": 27744502,
+          "sha256": "875deb62984828064ec9ab68b2bf66833254eac2d9e42a2a97f6c4fe09dfa90f",
+          "episode": 289,
+          "zip_path": "289/Engineering-Mysteries-289-Why-Rearview-Mirrors-Darken-Themselves.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-32/releases/download/archive-v1/Engineering-Mysteries-289-Why-Rearview-Mirrors-Darken-Themselves.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-289-YouTube.txt",
+          "role": "youtube",
+          "size": 2170,
+          "sha256": "087f936d3b5560de9118a5fcfd3b27551d42966714cc13a8ad571a16ac209610",
+          "episode": 289,
+          "zip_path": "289/Engineering-Mysteries-289-YouTube.txt",
+          "url": "media/289/Engineering-Mysteries-289-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-32/releases/download/archive-v1/Engineering-Mysteries-289-Why-Rearview-Mirrors-Darken-Themselves.mp4",
+      "sha256": "875deb62984828064ec9ab68b2bf66833254eac2d9e42a2a97f6c4fe09dfa90f",
+      "bytes": 27744502,
+      "thumbnail": "media/289/Engineering-Mysteries-289-Thumbnail.jpg"
+    },
+    {
+      "number": 290,
+      "title": "How Rechargeable Vehicle Battery Packs Are Made",
+      "description": "A non-instructional overview of integrated vehicle energy storage system design, industrial assembly and quality assurance.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 15095660,
+      "archive": "engineering-mysteries-archive-32",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-290-Captions.srt",
+          "role": "captions",
+          "size": 3502,
+          "sha256": "58c39d3520f56710c07fab0c9992baa3873274820392f3935f4caac839ac37d8",
+          "episode": 290,
+          "zip_path": "290/Engineering-Mysteries-290-Captions.srt",
+          "url": "media/290/Engineering-Mysteries-290-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-290-Credits.txt",
+          "role": "credits",
+          "size": 2986,
+          "sha256": "d93f57a83ab9085925b6b52661d7bb277998f40e5ff4715fb84ce60e11f869c8",
+          "episode": 290,
+          "zip_path": "290/Engineering-Mysteries-290-Credits.txt",
+          "url": "media/290/Engineering-Mysteries-290-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-290-How-Rechargeable-Battery-Packs-Are-Made.mp4",
+          "role": "video",
+          "size": 14755869,
+          "sha256": "2d6cddc57669d3322f8eb8eb740b6291d2adef8ec47beaeb4c22597c22aedc96",
+          "episode": 290,
+          "zip_path": "290/Engineering-Mysteries-290-How-Rechargeable-Battery-Packs-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-32/releases/download/archive-v1/Engineering-Mysteries-290-How-Rechargeable-Battery-Packs-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-290-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 331211,
+          "sha256": "e83b365afb9be40ef43d63cd5800697ea0e8c80deaf5e6ddbcc6da3484088457",
+          "episode": 290,
+          "zip_path": "290/Engineering-Mysteries-290-Thumbnail.jpg",
+          "url": "media/290/Engineering-Mysteries-290-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-290-YouTube.txt",
+          "role": "youtube",
+          "size": 2092,
+          "sha256": "700da81a40a218d3972421c084c3508ed9a2fc13642fc2e74e7968947a09f854",
+          "episode": 290,
+          "zip_path": "290/Engineering-Mysteries-290-YouTube.txt",
+          "url": "media/290/Engineering-Mysteries-290-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-32/releases/download/archive-v1/Engineering-Mysteries-290-How-Rechargeable-Battery-Packs-Are-Made.mp4",
+      "sha256": "2d6cddc57669d3322f8eb8eb740b6291d2adef8ec47beaeb4c22597c22aedc96",
+      "bytes": 14755869,
+      "thumbnail": "media/290/Engineering-Mysteries-290-Thumbnail.jpg"
+    },
+    {
+      "number": 291,
+      "title": "How Does Cassava Become Tapioca Starch?",
+      "description": "Real cassava roots from Uganda, genuine commercial cassava starch processing in Colombia and Vietnam, actual noodles and tapioca starch. High-level industrial separation concepts only, with explicit raw cassava safety warning; not home preparation instructions.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17686317,
+      "archive": "engineering-mysteries-archive-32",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-291-Captions.srt",
+          "role": "captions",
+          "size": 2869,
+          "sha256": "fca0270ed5fc8fd90d732634b2957fa15f329f651caac276dcfbb7e9b64d7a3d",
+          "episode": 291,
+          "zip_path": "291/Engineering-Mysteries-291-Captions.srt",
+          "url": "media/291/Engineering-Mysteries-291-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-291-Credits.txt",
+          "role": "credits",
+          "size": 2232,
+          "sha256": "30551c139a7543eb581336241ce24abf8c563504b8399a18513b6a5ef3f106d3",
+          "episode": 291,
+          "zip_path": "291/Engineering-Mysteries-291-Credits.txt",
+          "url": "media/291/Engineering-Mysteries-291-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-291-How-Cassava-Becomes-Tapioca-Starch.mp4",
+          "role": "video",
+          "size": 17289959,
+          "sha256": "5bf3e07ddb968361ce99710c0f0d0fad84caa408b1741c7bfae6446d17a2dfbf",
+          "episode": 291,
+          "zip_path": "291/Engineering-Mysteries-291-How-Cassava-Becomes-Tapioca-Starch.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-32/releases/download/archive-v1/Engineering-Mysteries-291-How-Cassava-Becomes-Tapioca-Starch.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-291-Narration.txt",
+          "role": "narration",
+          "size": 1948,
+          "sha256": "852ff0cd4f92e21ca7208bb291e56c9d9604638a1ba1ee47956aec59684d24d2",
+          "episode": 291,
+          "zip_path": "291/Engineering-Mysteries-291-Narration.txt",
+          "url": "media/291/Engineering-Mysteries-291-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-291-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 387181,
+          "sha256": "e264da7dccc6815e28fec1fd055d7cda36ae178f871de04cd6d47d68bebf3f49",
+          "episode": 291,
+          "zip_path": "291/Engineering-Mysteries-291-Thumbnail.jpg",
+          "url": "media/291/Engineering-Mysteries-291-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-291-YouTube.txt",
+          "role": "youtube",
+          "size": 2128,
+          "sha256": "a26cb11ea4d6372a8c2ae786e7b6ed932a0d949d013f307e487b5418ae978d79",
+          "episode": 291,
+          "zip_path": "291/Engineering-Mysteries-291-YouTube.txt",
+          "url": "media/291/Engineering-Mysteries-291-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-32/releases/download/archive-v1/Engineering-Mysteries-291-How-Cassava-Becomes-Tapioca-Starch.mp4",
+      "sha256": "5bf3e07ddb968361ce99710c0f0d0fad84caa408b1741c7bfae6446d17a2dfbf",
+      "bytes": 17289959,
+      "thumbnail": "media/291/Engineering-Mysteries-291-Thumbnail.jpg"
+    },
+    {
+      "number": 292,
+      "title": "How Fridges Get Their Hidden Insulation",
+      "description": "The cellular foam layer hidden inside refrigerator walls and doors, and how an industrial foaming line creates it.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 13446881,
+      "archive": "engineering-mysteries-archive-32",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-292-Captions.srt",
+          "role": "captions",
+          "size": 3359,
+          "sha256": "6a4a0be91505091acb872d4bb5e6db5c3072bdfbc04e0a0bcafc19308db26e36",
+          "episode": 292,
+          "zip_path": "292/Engineering-Mysteries-292-Captions.srt",
+          "url": "media/292/Engineering-Mysteries-292-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-292-Credits.txt",
+          "role": "credits",
+          "size": 2912,
+          "sha256": "3f6052f40048635f81cfb938c9cfbfa7058562c8acf826759e349ee4b2518eb5",
+          "episode": 292,
+          "zip_path": "292/Engineering-Mysteries-292-Credits.txt",
+          "url": "media/292/Engineering-Mysteries-292-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-292-How-Refrigerators-Get-Foam-Insulation.mp4",
+          "role": "video",
+          "size": 13176566,
+          "sha256": "d2cc626c7c845e0c0d3803543745531cbb91b7175ae4995836cdf2ae89f74fea",
+          "episode": 292,
+          "zip_path": "292/Engineering-Mysteries-292-How-Refrigerators-Get-Foam-Insulation.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-32/releases/download/archive-v1/Engineering-Mysteries-292-How-Refrigerators-Get-Foam-Insulation.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-292-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 262279,
+          "sha256": "26437bf676f5dd61c460e93f9384d71b689701c5ec772e0b8b1d7a12cae6ba2c",
+          "episode": 292,
+          "zip_path": "292/Engineering-Mysteries-292-Thumbnail.jpg",
+          "url": "media/292/Engineering-Mysteries-292-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-292-YouTube.txt",
+          "role": "youtube",
+          "size": 1765,
+          "sha256": "12e0a2c488c618ce079d33f4ee4c6145fc34a792144c6270b2b5eb3b8b1ac2be",
+          "episode": 292,
+          "zip_path": "292/Engineering-Mysteries-292-YouTube.txt",
+          "url": "media/292/Engineering-Mysteries-292-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-32/releases/download/archive-v1/Engineering-Mysteries-292-How-Refrigerators-Get-Foam-Insulation.mp4",
+      "sha256": "d2cc626c7c845e0c0d3803543745531cbb91b7175ae4995836cdf2ae89f74fea",
+      "bytes": 13176566,
+      "thumbnail": "media/292/Engineering-Mysteries-292-Thumbnail.jpg"
+    }
+  ]
+}
